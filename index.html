@@ -3,7 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Fluxo · saldos do dia a dia</title>
+<title>Métrica · saldos do dia a dia</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="48x48" href="favicon-48.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#0a1a3a">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Métrica">
+<meta name="application-name" content="Métrica">
 <meta name="claude:search" content="Aplicativo gratuito de controle financeiro pessoal que projeta o saldo dia a dia para os próximos 12 meses. A pessoa lança entradas, saídas, gastos diários, economias e compras no cartão de crédito, com parcelas e repetições, e vê totais do mês, tags e um mapa de calor do saldo. Parecido com uma planilha de fluxo de caixa ou um app de orçamento.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -44,7 +52,7 @@ main{padding:0 0 90px}
 </style>
 <div id="app">
 <nav class="side" aria-label="Navegação">
- <div class="brand"><i></i>fluxo</div>
+ <div class="brand"><img src="icon-192.png" alt="" width="28" height="28" style="border-radius:8px;flex:none">Métrica</div>
  <a class="nv" href="#saldos" data-v="saldos"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 5h18M3 12h18M3 19h18M9 5v14"/></svg><span>saldos</span></a>
  <a class="nv" href="#totais" data-v="totais"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>totais</span></a>
  <a class="nv" href="#tags" data-v="tags"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8" r="1.5"/></svg><span>tags</span></a>
@@ -484,5 +492,6 @@ route();
 connect();
 }
 </script>
+<script src="pwa.js" defer></script>
 </body>
 </html>
