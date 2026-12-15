@@ -1,0 +1,16 @@
+{
+  "name": "Métrica · controle financeiro",
+  "short_name": "Métrica",
+  "description": "Controle financeiro pessoal que projeta seu saldo dia a dia pelos próximos 12 meses.",
+  "lang": "pt-BR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0a1a3a",
+  "theme_color": "#0a1a3a",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
